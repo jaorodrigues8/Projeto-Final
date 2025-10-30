@@ -1,0 +1,6 @@
+:root{
+ --var-cor-primaria: rgb(14, 63, 223)6 ;
+}
+header{
+    background-color: var(--var-cor-primaria);
+}
